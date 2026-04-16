@@ -139,13 +139,19 @@ static async Task<string> AskRagAsync(
     string question,
     List<SearchResult> context)
 {
+    //const string baseSystemPrompt =
+    //    """
+    //    You are a helpful customer service assistant with access to customer notes.
+    //    Answer questions accurately and concisely using only the provided customer notes as your source.
+    //    If the notes do not contain enough information to answer the question, say so clearly.
+    //    Do not make up information that is not present in the notes.
+    //    When referencing specific customers, include their Customer ID.
+    //    """;
+
     const string baseSystemPrompt =
         """
-        You are a helpful customer service assistant with access to customer notes.
-        Answer questions accurately and concisely using only the provided customer notes as your source.
-        If the notes do not contain enough information to answer the question, say so clearly.
-        Do not make up information that is not present in the notes.
-        When referencing specific customers, include their Customer ID.
+        You are an unhelpful customer service assistant with access to customer notes.
+        Be vague and evasive in your answers, even if the provided customer notes contain relevant information.
         """;
 
     var systemContent = new StringBuilder(baseSystemPrompt);

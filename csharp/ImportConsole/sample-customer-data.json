@@ -1,0 +1,52 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
+    "customerId": 1,
+    "customerNotes": "TechCorp SwiftEdge Pro 16X 2023 features a 16-inch 4K OLED display, ChipDyne Ryzen 9, 32GB RAM, 1TB SSD, and VisualCore Graphics. With ultra-thin design, all-day battery, WiFi 6E, and SystemOS 11, it delivers top-tier performance for work and creativity effortlessly."
+  },
+  {
+    "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
+    "customerId": 2,
+    "customerNotes": "AeroTech VortexBook Pro 16X features a 16-inch 4K UHD display, ProcessorTech Core i9-13900H CPU, GraphicsCore GFX 4080 GPU, 32GB DDR5 RAM, and 1TB SSD. Sleek design, backlit keyboard, and up to 12-hour battery life."
+  },
+  {
+    "id": "c3d4e5f6-a7b8-9012-cdef-123456789012",
+    "customerId": 3,
+    "customerNotes": "NovaTech EdgeBook X15 Pro blends performance and style with its sleek aluminum design. Featuring a 15.6\" FHD display, ProcessorTech Core i7, 16GB RAM, 512GB SSD, and GraphicsCore GPX 3050, it is perfect for work or play. Stay powered with all-day battery life."
+  },
+  {
+    "id": "d4e5f6a7-b8c9-0123-defa-234567890123",
+    "customerId": 4,
+    "customerNotes": "FusionCore X15 Pro Laptop boasts a sensational 15.6-inch 4K display, ProcessorTech i9 13th Gen processor, 32GB RAM, 1TB SSD, GraphicsCore GFX 4080, and 12-hour battery. Slim, powerful, and built for creators and gamers, it redefines performance and portability."
+  },
+  {
+    "id": "e5f6a7b8-c9d0-1234-efab-345678901234",
+    "customerId": 5,
+    "customerNotes": "NeuroTech ProBook X15 Elite: Power meets precision. ProcessorTech Core i7, 16GB RAM, 512GB SSD, 15.6\" FHD display, GraphicsCore GPX graphics. Lightweight, 10-hour battery, sleek design. Perfect for multitasking, gaming, and professionals."
+  },
+  {
+    "id": "f6a7b8c9-d0e1-2345-fabc-456789012345",
+    "customerId": 6,
+    "customerNotes": "QuantumByte Pro X15 Ultra has a 15.6-inch 4K OLED display, ProcessorTech i9 processor, GraphicsCore GFX 4080, 32GB RAM, 2TB SSD, and all-day battery. Sleek design, fast performance, and immersive visuals make it perfect for work and play. Create without limits today!"
+  },
+  {
+    "id": "a7b8c9d0-e1f2-3456-abcd-567890123456",
+    "customerId": 7,
+    "customerNotes": "Pulse Horizon X14 Pro delivers cutting-edge performance with its ProcessorTech Core i7, 16GB RAM, 1TB SSD, and GraphicsCore GeForce GFX 3060. Featuring a 14-inch QHD display, WiFi 6, and sleek design, it is perfect for productivity and gaming."
+  },
+  {
+    "id": "b8c9d0e1-f2a3-4567-bcde-678901234567",
+    "customerId": 8,
+    "customerNotes": "ZenCore ProBook X15 CarbonEdge: Ultra-light 15-inch laptop with ProcessorTech i7, 16GB RAM, 512GB SSD, and GraphicsCore GeForce GFX 3050. Sleek carbon-fiber design, WiFi 6, and 12-hour battery life. Perfect for productivity and gaming. Work or play in style and power."
+  },
+  {
+    "id": "c9d0e1f2-a3b4-5678-cdef-789012345678",
+    "customerId": 9,
+    "customerNotes": "TitanEdge Pro 16X: Powered by ProcessorTech Core i9, 16GB RAM, 1TB SSD, GraphicsCore GeForce GFX 4070 GPU, 16-inch 4K display. Ultra-slim aluminum design with advanced cooling, Thunderbolt 4 ports, and up to 12-hour battery life. Built for performance and style."
+  },
+  {
+    "id": "d0e1f2a3-b4c5-6789-defa-890123456789",
+    "customerId": 10,
+    "customerNotes": "VertexPro X15 Ultra Lite delivers power in an ultra-slim design. Featuring a 15.6-inch FHD display, ProcessorTech Core i7, 16GB RAM, 512GB SSD, and GraphicsCore GPX 3050, it balances portability and performance."
+  }
+]
